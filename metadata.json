@@ -1,0 +1,5 @@
+{
+  "name": "Imagine 5 - Sentiment Analyzer",
+  "description": "A comprehensive sentiment analysis system powered by Gemini 2.5 Flash. Analyze text, customer reviews, or documents to extract emotional tone, sentiment scores, and actionable insights with visualization.",
+  "requestFramePermissions": []
+}
